@@ -13,7 +13,7 @@ A collection of **workout exercise GIFs** from [ExerciseDB](https://exercisedb.d
 ## 🚀 Usage
 1. **Download** the repo:
    ```bash
-   git clone https://github.com/your-username/Workout-Animated-GIF.git
+   git clone https://github.com/Bourdon94m/Workout-Animated-GIF.git
 
 
 ## 📢 Contribute
